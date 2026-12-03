@@ -1,1 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Lucas: mecânica a diesel, aprendizado em C# e projetos de programação.">
+  <title>Lucas | Portfólio</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1120;
+      --panel: #121c30;
+      --text: #edf3ff;
+      --muted: #a7b5ca;
+      --accent: #61e6bd;
+      --line: rgba(167, 181, 202, .18);
+    }
 
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: radial-gradient(ellipse at 85% 0%, #17304a 0, transparent 38%), var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+    a { color: inherit; }
+    .container { width: min(1080px, calc(100% - 40px)); margin: 0 auto; }
+    header { padding: 24px 0; border-bottom: 1px solid var(--line); }
+    nav { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .brand { font-weight: 800; letter-spacing: .04em; text-decoration: none; }
+    .brand span { color: var(--accent); }
+    nav ul { display: flex; flex-wrap: wrap; gap: 22px; margin: 0; padding: 0; list-style: none; }
+    nav a { color: var(--muted); text-decoration: none; font-size: .95rem; }
+    nav a:hover, nav a:focus-visible { color: var(--accent); }
+    .hero { padding: 100px 0 82px; }
+    .eyebrow { color: var(--accent); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: .82rem; }
+    h1 { max-width: 760px; margin: 12px 0; font-size: clamp(2.8rem, 8vw, 5.4rem); line-height: 1.02; letter-spacing: -.055em; }
+    h1 span { color: var(--accent); }
+    .intro { max-width: 680px; color: var(--muted); font-size: 1.15rem; }
+    .button { display: inline-block; margin-top: 20px; padding: 12px 18px; border-radius: 9px; background: var(--accent); color: #062018; font-weight: 800; text-decoration: none; }
+    section { padding: 64px 0; border-top: 1px solid var(--line); }
+    h2 { margin: 0 0 10px; font-size: clamp(1.8rem, 4vw, 2.5rem); letter-spacing: -.03em; }
+    .section-lead { margin: 0 0 28px; color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+    .card { padding: 22px; background: rgba(18, 28, 48, .85); border: 1px solid var(--line); border-radius: 14px; }
+    .card h3 { margin: 0 0 8px; font-size: 1.1rem; }
+    .card p { margin: 0; color: var(--muted); }
+    .project-link { color: var(--accent); text-decoration: none; }
+    .project-link:hover { text-decoration: underline; }
+    .tags { display: flex; flex-wrap: wrap; gap: 10px; }
+    .tag { padding: 8px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--text); }
+    footer { padding: 26px 0; color: var(--muted); text-align: center; border-top: 1px solid var(--line); }
+    @media (max-width: 600px) {
+      nav { align-items: flex-start; flex-direction: column; }
+      nav ul { gap: 14px; }
+      .hero { padding: 72px 0 60px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav aria-label="Navegação principal">
+        <a class="brand" href="#inicio">LUCAS<span>.</span></a>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#competencias">Competências</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container" id="inicio" style="border-top: 0">
+      <p class="eyebrow">Portfólio pessoal</p>
+      <h1>Olá, eu sou <span>Lucas.</span></h1>
+      <p class="intro">Sou mecânico a diesel e aprendiz de programação em C#. Gosto de aprender na prática, resolver problemas e desenvolver novas habilidades, tanto na área mecânica quanto na tecnologia.</p>
+      <a class="button" href="#projetos">Conheça meus projetos</a>
+    </section>
+
+    <section id="sobre">
+      <div class="container">
+        <h2>Sobre mim</h2>
+        <p class="section-lead">Experiência prática, curiosidade e vontade de evoluir.</p>
+        <div class="card">
+          <p>Meu nome é Lucas. Tenho experiência e interesse em mecânica a diesel e estou começando minha jornada na programação, estudando os fundamentos de C#. Estou construindo meus conhecimentos passo a passo por meio de exercícios e projetos próprios.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos">
+      <div class="container">
+        <h2>Meus projetos</h2>
+        <p class="section-lead">Projetos e repositórios que fazem parte da minha jornada de aprendizado.</p>
+        <div class="grid">
+          <article class="card">
+            <h3><a class="project-link" href="https://github.com/lucassenai20102026-crypto/Loja-Itens">Loja-Itens</a></h3>
+            <p>Projeto em C# relacionado a uma loja de itens.</p>
+          </article>
+          <article class="card">
+            <h3><a class="project-link" href="https://github.com/lucassenai20102026-crypto/Ficha-Heroi">Ficha-Heroi</a></h3>
+            <p>Projeto em C# para criar ou trabalhar com uma ficha de herói.</p>
+          </article>
+          <article class="card">
+            <h3><a class="project-link" href="https://github.com/lucassenai20102026-crypto/Primeiro-Git-24-11-26">Primeiro-Git-24-11-26</a></h3>
+            <p>Um dos meus primeiros passos com programação e Git.</p>
+          </article>
+          <article class="card">
+            <h3><a class="project-link" href="https://github.com/lucassenai20102026-crypto/ola-jogador-csharp">ola-jogador-csharp</a></h3>
+            <p>Projeto introdutório em C# para praticar os conceitos básicos.</p>
+          </article>
+          <article class="card">
+            <h3><a class="project-link" href="https://github.com/lucassenai20102026-crypto/Atividade">Atividade</a></h3>
+            <p>Este portfólio, desenvolvido com HTML e CSS.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades">
+      <div class="container">
+        <h2>Habilidades e conhecimentos</h2>
+        <p class="section-lead">Conhecimentos atuais e áreas em desenvolvimento.</p>
+        <div class="tags">
+          <span class="tag">Mecânica a diesel</span>
+          <span class="tag">Aprendiz de C#</span>
+          <span class="tag">C# básico</span>
+          <span class="tag">Lógica de programação — em aprendizado</span>
+          <span class="tag">HTML e CSS — fundamentos</span>
+          <span class="tag">Git e GitHub — fundamentos</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="competencias">
+      <div class="container">
+        <h2>Competências</h2>
+        <p class="section-lead">Qualidades que levo para o trabalho e para os estudos.</p>
+        <div class="grid">
+          <article class="card"><h3>Resolução de problemas</h3><p>Busco entender o problema e encontrar soluções práticas.</p></article>
+          <article class="card"><h3>Atenção aos detalhes</h3><p>Cuido dos detalhes e procuro seguir cada etapa com atenção.</p></article>
+          <article class="card"><h3>Responsabilidade</h3><p>Comprometimento com tarefas, prazos e segurança no trabalho.</p></article>
+          <article class="card"><h3>Vontade de aprender</h3><p>Estou sempre disposto a aprender e melhorar minhas habilidades.</p></article>
+          <article class="card"><h3>Organização</h3><p>Gosto de manter as tarefas e os projetos organizados.</p></article>
+          <article class="card"><h3>Trabalho em equipe</h3><p>Colaboração, respeito e troca de conhecimentos com outras pessoas.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 Lucas — Portfólio pessoal</div>
+  </footer>
+</body>
+</html>
